@@ -76,6 +76,19 @@ Unpolished smartphone selfie photo of a woman in her early 30s with visible natu
 
 **Tip:** Use as the thumbnail of a UGC video ad; never present it as a real customer review.
 
+### 23. Lit amber hero with copy space
+
+![home-05 before vs after: lazy prompt (left) vs this prompt (right), rendered with flux-2-klein-9b-text-to-image](https://raw.githubusercontent.com/AL-Global-Org/awesome-image-generation-1/prompt-pairs/promos/candle-before.jpg) ![](https://raw.githubusercontent.com/AL-Global-Org/awesome-image-generation-1/prompt-pairs/promos/candle-after.jpg)
+
+*Left: lazy prompt. Right: this prompt. Settings: 4:5, flux-2-klein-9b-text-to-image, $0.0102 a render.*
+
+```
+Commercial lifestyle packshot of a single 200g matte amber-glass candle jar, cream label printed with "EMBER" in bold serif and "200 g" underneath, one lit wick with a small steady flame, standing on a travertine plinth, warm side light from camera left, faint window shadow across the plinth, deep taupe wall, red glow through the glass at the lower third, 85mm f/2.8, generous empty wall space above the flame for copy, 4:5 vertical
+```
+
+**Tip:** Naming the label text and the flame is what turns this from a blank mockup into a sellable frame. Keep the upper third empty so a price or headline has somewhere to sit.
+
+
 ## Supplements
 
 ### 5. Clean packshot hero
